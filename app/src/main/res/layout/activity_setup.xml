@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#000000">
+
+    <EditText
+        android:id="@+id/etScanUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="file:///data/channel_list.xml"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#888888"
+        android:hint="URL ili path do XML/TXT fajla"
+        android:inputType="text"
+        android:background="#333333"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pritisni Scan za početak"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnScan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SCAN" />
+
+    <Button
+        android:id="@+id/btnFinish"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ZAVRSI"
+        android:visibility="gone"/>
+
+</LinearLayout>
